@@ -1,126 +1,110 @@
-```{=html}
-<h1 align="center">
-```
-Hi, I'm Jayanth Kumar G. 👋
-```{=html}
-</h1>
-```
-```{=html}
-<h3 align="center">
-```
-Aspiring Data Engineer \| Building Practical Data Solutions
-```{=html}
-</h3>
-```
-```{=html}
-<p align="center">
-```
-`<a href="https://www.linkedin.com/in/jayanthkumarg">`{=html}LinkedIn`</a>`{=html}
-•
-`<a href="https://www.datascienceportfol.io/jayanthkumarg">`{=html}Portfolio`</a>`{=html}
-•
-`<a href="https://www.credly.com/users/jayanth-kumar-g.13fe26e9">`{=html}Credly`</a>`{=html}
-```{=html}
-</p>
-```
 
-------------------------------------------------------------------------
+# Hi, I'm Jayanth Kumar G. 👋
+
+### Aspiring Data Engineer | Building Practical Data Solutions
+
+[LinkedIn](https://www.linkedin.com/in/jayanthkumarg) •
+[Portfolio](https://www.datascienceportfol.io/jayanthkumarg) •
+[Credly](https://www.credly.com/users/jayanth-kumar-g.13fe26e9) •
+[Twitter (X)](https://x.com/Jayanth8080)
+
+---
 
 ## About
 
-I'm a Computer Science graduate interested in **Data Engineering,
-analytics, and solving practical data problems**. My focus is on
-understanding how data moves through a system --- from ingestion and
-processing to reliable storage and useful insights.
+Computer Science graduate focused on **Data Engineering, data analytics, and practical problem-solving**.
 
-I'm currently developing my skills in batch data processing, lakehouse
-technologies, data quality, and applied machine learning through
-hands-on projects.
+Interested in designing data pipelines, processing data at scale, building reliable data systems, and turning raw data into meaningful insights.
 
--   🎯 **Career focus:** Data Engineering
--   🧱 **Areas of interest:** Data pipelines, lakehouse architecture,
-    batch processing, data quality, and analytics
--   🛠️ **Currently building:** An India electricity-sector analysis
-    system
--   📍 **Based in:** Bengaluru, India
+- 🎯 Career focus: Data Engineering
+- 🧱 Interests: Data pipelines, Lakehouse architecture, batch processing and data quality
+- 🛠️ Currently building: An India electricity-sector analysis system
+- 📍 Bengaluru, India
 
-## Featured project
+## Featured Projects
 
-### ⚡ Unified System for India Electricity Analysis using Data Engineering Technologies
+### ⚡ Unified System for India Electricity Analysis
 
-A lightweight, batch-oriented project designed to integrate Indian
-electricity-sector datasets and support generation forecasting and CO₂
-footprint analysis.
+A batch-oriented Data Engineering project focused on integrating Indian electricity-sector datasets for generation analysis, forecasting and CO₂ footprint assessment.
 
-**Technical direction** - **Processing:** Python, Apache Spark - **Table
-format:** Apache Iceberg - **Object storage:** SeaweedFS
-(S3-compatible) - **Forecasting:** XGBoost - **Explainability:** SHAP -
-**Dashboard:** FastHTML + MonsterUI
+**Technology direction:** Python, Apache Spark, Apache Iceberg, SeaweedFS, XGBoost, SHAP, FastHTML and MonsterUI.
 
-**What I'm working towards** - Integrating data from official
-electricity-sector sources - Organising data through Bronze, Silver, and
-Gold layers - Analysing electricity generation and coal-stock
-availability - Exploring generation forecasting and forecast
-evaluation - Estimating source-wise CO₂ footprint using reference
-emission factors
+[Explore Repository](https://github.com/Jayanth0721/Unified-Indian-Electricity-Data-Management-Predictive-Analytics-Using-Data-Engineering-ML-Techniques)
 
-[Explore the
-project](https://github.com/Jayanth0721/Unified-Indian-Electricity-Data-Management-Predictive-Analytics-Using-Data-Engineering-ML-Techniques)
+### 🚀 FastMojoApp (FMA)
 
-## Other work
+A productivity application combining file conversion, PDF tools, media management and a knowledge vault, with desktop and browser-based interfaces.
 
-### 🎵 Emotion-Based Music Recommendation System
+**Technologies:** Python, FastAPI, Rust, Dioxus, WebAssembly and PyWebView.
 
-A webcam-based project exploring emotion recognition and music
-recommendations, built with MediaPipe, Keras, OpenCV, and Streamlit.
+[Explore Repository](https://github.com/Jayanth0721/FastMojoApp-FMA)
 
-[Explore the
-repository](https://github.com/Jayanth0721/Emotion-Based-Music-Recommendation-System)
+### 📈 Stock Market Data Analysis using Kafka
 
-## Technology interests
+A data engineering project exploring Kafka-based data movement and AWS data services for stock market data processing and querying.
 
-  Area                      Technologies
-  ------------------------- --------------------------------------
-  Programming & data        Python, SQL
-  Data engineering          Apache Spark, Apache Iceberg, Hadoop
-  Storage & databases       SeaweedFS, PostgreSQL, MongoDB
-  Analytics & ML            Pandas, XGBoost, SHAP
-  Applications              Streamlit, FastHTML
-  Development environment   Linux, WSL2, Git
+**Technologies:** Python, Apache Kafka, AWS EC2, S3, Glue and Athena.
 
-*This list reflects technologies I've worked with, studied, or am
-currently exploring; it is not a claim of equal proficiency across every
-tool.*
+[Explore Repository](https://github.com/Jayanth0721/Stock-market-data-analysis-with-the-help-of-kafka)
 
-## Learning and development
+### 🤖 Ashoka – GenAI Governance Platform
 
-I value building a solid foundation, documenting what I learn, and
-improving projects through practical implementation. My current learning
-priorities are:
+An AI-powered platform for content analysis, quality monitoring, risk assessment and multi-platform content transformation.
 
--   Designing maintainable batch data pipelines
--   Working with lakehouse table formats and object storage
--   Applying data validation and quality checks
--   Improving SQL and Python problem-solving
--   Understanding the complete path from raw data to analytics
+**Technologies:** Python, NiceGUI, Gemini API and DuckDB.
+
+[Explore Repository](https://github.com/Jayanth0721/aws_hackathon_ai_4_bharat)
+
+### 🛡️ Anveshane AI
+
+An AI-assisted procurement evaluation platform focused on document intelligence, evidence-backed evaluation and auditability.
+
+**Technologies:** Python, FastAPI, Gemini and SQLite.
+
+[Explore Repository](https://github.com/Jayanth0721/Anveshane_AI)
+
+### 📊 IPL Data Analysis (2008–2023)
+
+A data analysis project involving dataset preparation, transformations, pivot tables and visualization of IPL statistics.
+
+[Explore Repository](https://github.com/Jayanth0721/IPL-Data-Analysis-from-2008-to-2023)
+
+### 🔄 CoinCap ETL Project
+
+A Python ETL exercise involving API data extraction, missing-value handling and loading transformed data into DuckDB.
+
+[Explore Repository](https://github.com/Jayanth0721/ETL-Project-Coincap-)
+
+## Technology Interests
+
+| Area | Technologies |
+|---|---|
+| Programming | Python, SQL, Java |
+| Data Engineering | Apache Spark, Apache Kafka, Apache Iceberg, Hadoop |
+| Storage & Databases | DuckDB, PostgreSQL, MongoDB, SeaweedFS |
+| Cloud | AWS S3, EC2, Glue, Athena |
+| Analytics & ML | Pandas, XGBoost, SHAP |
+| Application Development | FastAPI, Streamlit, FastHTML |
+| Tools | Git, Linux, WSL2, Docker/Podman |
+
+*Technologies listed reflect a combination of hands-on work, training and ongoing learning, not equal proficiency across every tool.*
+
+## Currently Learning
+
+- Designing maintainable data pipelines
+- Lakehouse architecture and table formats
+- Data quality and validation
+- Distributed data processing with Spark
+- Practical SQL and Python problem-solving
 
 ## Connect
-
-I'm interested in connecting with engineers, learning from practical
-projects, and exploring opportunities in Data Engineering.
 
 - **LinkedIn:** [jayanthkumarg](https://www.linkedin.com/in/jayanthkumarg)
 - **Portfolio:** [Data Science Portfolio](https://www.datascienceportfol.io/jayanthkumarg)
 - **Credly:** [Certifications & Badges](https://www.credly.com/users/jayanth-kumar-g.13fe26e9)
 - **Email:** jayanth0721@gmail.com
 - **Twitter (X):** [@Jayanth8080](https://x.com/Jayanth8080)
-------------------------------------------------------------------------
 
-```{=html}
-<p align="center">
-```
-`<i>`{=html}Build with purpose. Learn by doing. Make data
-useful.`</i>`{=html}
-```{=html}
-</p>
-```
+---
+
+*Build with purpose. Learn by doing. Make data useful.*
