@@ -12,14 +12,14 @@
 
 ## About
 
-Computer Science graduate focused on **Data Engineering, data analytics, and practical problem-solving**.
+Pursuing Master's in Data Science & I'm focused on **Data Engineering, data analytics, and practical problem-solving**.
 
 Interested in designing data pipelines, processing data at scale, building reliable data systems, and turning raw data into meaningful insights.
 
 - 🎯 Career focus: Data Engineering
 - 🧱 Interests: Data pipelines, Lakehouse architecture, batch processing and data quality
 - 🛠️ Currently building: An India electricity-sector analysis system
-- 📍 Bengaluru, India
+- 📍 Bangalore Rural Doddaballapur, India
 
 ## Featured Projects
 
